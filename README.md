@@ -1,54 +1,34 @@
-HotelBooking - Hệ thống đặt phòng khách sạn
-- Giới thiệu
-HotelBooking là một hệ thống đặt phòng khách sạn trực tuyến được phát triển như một bài tập lớn cho môn Project 1. Hệ thống cho phép người dùng tìm kiếm, xem thông tin và đặt phòng khách sạn một cách thuận tiện.
-Công nghệ sử dụng
-- Frontend
+# Hotel Booking — Full-stack Project
 
-* React.js
-* Redux (quản lý state)
-* Axios (gọi API)
-* Material-UI/Tailwind CSS (UI framework)
-* React Router (routing)
+Academic online hotel booking application with a React frontend and Spring Boot backend.
 
-- Backend
+Course project. Related HotelBooking contains a separate backend snapshot; compare changes before considering consolidation.
 
-* Spring Boot
-* Spring Security (xác thực và phân quyền)
-* Spring Data JPA (tương tác với database)
-* JWT (JSON Web Token)
+[Original detailed guide](README.vi.md)
 
-- Database & Storage
+## Key features
 
-* MySQL
-* AWS S3 (lưu trữ hình ảnh)
+- Room search, room details and booking workflows are documented.
+- Separate frontend and backend implementations.
 
-- Tính năng chính
+## Repository structure
 
-* Người dùng
+| Path | Purpose |
+| --- | --- |
+| [`HotelBooking/HotelBooking/`](HotelBooking/HotelBooking/) | Backend project |
+| [`HotelBooking/HotelBooking_FrontEnd/`](HotelBooking/HotelBooking_FrontEnd/) | Frontend project |
 
-Đăng ký, đăng nhập, quản lý tài khoản
-Tìm kiếm khách sạn theo nhiều tiêu chí
-Xem thông tin chi tiết phòng và khách sạn
-Đặt phòng và quản lý đơn đặt phòng
-Đánh giá và bình luận
+## Getting started
 
+From the repository root, use an isolated development environment and the commands appropriate for your platform.
 
-* Quản trị viên
+```bash
+# Consult the existing guide and each nested project's manifests.
+cd HotelBooking
+```
 
-Quản lý thông tin khách sạn
-Quản lý phòng
-Quản lý đơn đặt phòng
-Thống kê doanh thu
-Quản lý người dùng
+Configure a local development database and verify the backend and frontend ports. Preserve historical coursework, and avoid committing actual booking/customer details.
 
+## Validation and maintenance
 
-
-- Cài đặt và Chạy project
-* Yêu cầu hệ thống
-
-Node.js (v14 trở lên)
-Java Development Kit (JDK 11 trở lên)
-MySQL (v8.0 trở lên)
-Maven 
-- License
-* MIT
+The README describes the existing files and documentation. Runtime behavior, dependencies and deployment readiness need to be verified in the target environment before relying on this project.
